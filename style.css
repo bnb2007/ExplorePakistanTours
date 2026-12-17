@@ -1,0 +1,16 @@
+/* Explore Pakistan Tours: shared stylesheet. Customize the colours and wording. */
+:root { --forest: #145b3b; --cream: #f7f5ed; --gold: #e5b84b; }
+body { font-family: Arial, Helvetica, sans-serif; background: var(--cream); color: #24332b; }
+.hero-section { background: linear-gradient(90deg, rgba(9,45,31,.82), rgba(9,45,31,.35)), url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1600') center/cover; }
+.hero-section h1 { max-width: 850px; margin: auto; }
+.eyebrow { color: #b58a22; font-weight: 700; letter-spacing: .12em; font-size: .8rem; }
+.card { border: 0; border-radius: 14px; overflow: hidden; box-shadow: 0 5px 18px rgba(0,0,0,.08); transition: transform .25s ease, box-shadow .25s ease; }
+.card:hover { transform: translateY(-6px); box-shadow: 0 10px 24px rgba(0,0,0,.15); }
+.card-img-top { height: 210px; object-fit: cover; }
+.info-panel { background: white; border-radius: 14px; padding: 1.5rem; box-shadow: 0 5px 18px rgba(0,0,0,.07); }
+.site-footer { background-color: var(--forest) !important; }
+body.dark-mode { background: #17221c; color: #f3f4ef; }
+body.dark-mode .card, body.dark-mode .info-panel { background: #26372e; color: #f3f4ef; }
+body.dark-mode .text-muted { color: #c4cec7 !important; }
+body.dark-mode .table { color: #f3f4ef; }
+@media (max-width: 576px) { .hero-section { padding-top: 3rem !important; padding-bottom: 3rem !important; } .hero-section h1 { font-size: 2.2rem; } .card-img-top { height: 180px; } }
